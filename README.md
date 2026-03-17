@@ -24,8 +24,15 @@ cheatsheet of common tricks so you can crack every problem before diving in.
 | 22–24  | Graphs – BFS / DFS             | 6        |
 | 25–27  | Heaps & Top-K Elements         | 6        |
 | 28–30  | String Manipulation            | 6        |
+| 31–33  | Backtracking                   | 5        |
+| 34–36  | Stack & Queue                  | 6        |
+| 37–39  | Intervals                      | 6        |
+| 40–42  | Matrix & 2-D Arrays            | 6        |
+| 43–45  | Sorting & Searching            | 6        |
+| 46–48  | Math & Statistics              | 6        |
+| 49–51  | Bit Manipulation               | 6        |
 
-**Total: 60 problems across 10 topics in 30 days.**
+**Total: 101 problems across 17 topics in 51 days.**
 
 ## How to Use This Plan
 
@@ -50,3 +57,10 @@ cheatsheet of common tricks so you can crack every problem before diving in.
 | [plan/topic_08_graphs.md](plan/topic_08_graphs.md) | Graphs – BFS / DFS |
 | [plan/topic_09_heaps_top_k.md](plan/topic_09_heaps_top_k.md) | Heaps & Top-K Elements |
 | [plan/topic_10_strings.md](plan/topic_10_strings.md) | String Manipulation |
+| [plan/topic_11_backtracking.md](plan/topic_11_backtracking.md) | Backtracking |
+| [plan/topic_12_stack_queue.md](plan/topic_12_stack_queue.md) | Stack & Queue |
+| [plan/topic_13_intervals.md](plan/topic_13_intervals.md) | Intervals |
+| [plan/topic_14_matrix.md](plan/topic_14_matrix.md) | Matrix & 2-D Arrays |
+| [plan/topic_15_sorting.md](plan/topic_15_sorting.md) | Sorting & Searching |
+| [plan/topic_16_math_statistics.md](plan/topic_16_math_statistics.md) | Math & Statistics |
+| [plan/topic_17_bit_manipulation.md](plan/topic_17_bit_manipulation.md) | Bit Manipulation |
